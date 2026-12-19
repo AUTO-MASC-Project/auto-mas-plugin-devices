@@ -1,7 +1,7 @@
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 import type { Context } from 'cordis'
-import type { Row } from '@auto-mas/plugin-sdk/server/storage'
+import type { Row } from '@auto-mas/plugin-sdk/server/database'
 import type { UiRegistry } from '@auto-mas/plugin-sdk/server/ui'
 const exec = promisify(execFile)
 
